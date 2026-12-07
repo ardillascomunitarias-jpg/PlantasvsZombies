@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelsData
   levels:
   - enemies:
-    - enemyPrefab: {fileID: 5165498930169638107, guid: 3dbaf5fa05a3a3f4bb912a58c7bb09ec, type: 3}
-      spawnTime: 3
-      laneIndex: 0
+    - enemyPrefab: {fileID: 4059060311314976147, guid: 0b68697afc8ecff46b41ea7c1c96c9d7, type: 3}
+      spawnTime: 1
+      laneIndex: 2
     - enemyPrefab: {fileID: 5165498930169638107, guid: 3dbaf5fa05a3a3f4bb912a58c7bb09ec, type: 3}
       spawnTime: 3
       laneIndex: 3
@@ -87,4 +87,4 @@ MonoBehaviour:
     - {fileID: 2800467916204303270, guid: d35ed317b5168754c8f04fa41ef8b9fd, type: 3}
     - {fileID: 540637585267850151, guid: 279027de330aec84eaffd99d2177ced9, type: 3}
     skyboxMaterial: {fileID: 2100000, guid: 94caf2ba4ca5e46bfaba53afcc8778dd, type: 2}
-  currentIndex: 0
+  currentIndex: 3
