@@ -27,7 +27,8 @@ public class EnemiesManager : MonoBehaviour
         Lane lane = laneManager.GetLane(enemy.laneIndex);
         Zombie zombie = PoolManager.Instance.GetObject(enemy.enemyPrefab,
             lane.LaneStart.position).GetComponent<Zombie>();
-            RegisterEnemy(zombie);
+        zombie.CurrentLane = enemy.laneIndex;
+        RegisterEnemy(zombie);
         zombie.Initialize();
     }
     public void RegisterEnemy(Zombie zombie)

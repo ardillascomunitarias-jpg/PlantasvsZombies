@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 7b03b95013f3e9443842d678e5e43ec7
+guid: 0e0da4fd74125824e8ba57b5199362f0
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
@@ -31,11 +31,11 @@ ModelImporter:
     extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
-      name: Spin
+      name: Attack
       takeName: mixamo.com
       internalID: -203655887218126122
       firstFrame: 0
-      lastFrame: 78
+      lastFrame: 79
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
