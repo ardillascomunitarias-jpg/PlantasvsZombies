@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Zombie 2
   m_EditorClassIdentifier: Assembly-CSharp::ZombieData
   maxHealth: 300
-  moveSpeed: 0.3
+  moveSpeed: 0.4
   damage: 25
   attackRange: 2
   attackCooldown: 2
