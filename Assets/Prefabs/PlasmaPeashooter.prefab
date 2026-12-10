@@ -122,6 +122,7 @@ MonoBehaviour:
   onTakeDamage:
     m_PersistentCalls:
       m_Calls: []
+  lossHealthEvents: []
 --- !u!114 &5956186271596290583
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -138,7 +139,7 @@ MonoBehaviour:
   initialRotationY: 90
   blinkDuration: 3
   price: 100
-  shooterPlantData: {fileID: 11400000, guid: 8997221262eb55443a95c6531e35713b, type: 2}
+  shooterPlantData: {fileID: 11400000, guid: 65b88150828a0044ca384c765f8ad7fa, type: 2}
   shootPivot: {fileID: 7016369119859836058}
 --- !u!114 &1434858444915861204
 MonoBehaviour:

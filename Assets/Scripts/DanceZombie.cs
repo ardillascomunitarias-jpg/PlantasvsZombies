@@ -9,9 +9,12 @@ public class DanceZombie : Zombie
     private float changeLaneSpeed = 2f;
     [SerializeField]
     private string spinAnimationName = "Spin";
+    [SerializeField]
     private float distanceToMove;
+    
     public void ChangeLane()
     {
+        StopAllCoroutines();
         currentTarget = null;
         if (currentLane == 0)
         {
@@ -55,6 +58,7 @@ public class DanceZombie : Zombie
             transform.position = currentPosition;
             yield return null;
         }
+        canAttack = true; 
         characterCollider.enabled = true;
         ActivateTargetDetection(true);
     }

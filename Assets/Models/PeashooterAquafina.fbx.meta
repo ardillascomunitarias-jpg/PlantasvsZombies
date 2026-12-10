@@ -1,9 +1,29 @@
 fileFormatVersion: 2
-guid: 8036d42aa36a3e84885924d474545f07
+guid: f305f83f498733b45b6740c5d8e5175d
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CHAR_PEASHOOTER_AQUAFINA_BODY
+    second: {fileID: 2100000, guid: 8f405419c97675441828f0bc78899229, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CHAR_PEASHOOTER_AQUAFINA_EYE
+    second: {fileID: 2100000, guid: 197cd3aceef054f459c3759095cf19c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CHAR_PEASHOOTER_AQUAFINA_HEAD
+    second: {fileID: 2100000, guid: bc764c9f87d766d43a62b34e2952c79e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CHAR_PEASHOOTER_AQUAFINA_HEADPROP
+    second: {fileID: 2100000, guid: 72db387af92e17c4c9958336e327ca94, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -29,36 +49,7 @@ ModelImporter:
     animationWrapMode: 0
     extraExposedTransformPaths: []
     extraUserProperties: []
-    clipAnimations:
-    - serializedVersion: 16
-      name: Dance
-      takeName: mixamo.com
-      internalID: -203655887218126122
-      firstFrame: 0
-      lastFrame: 212
-      wrapMode: 0
-      orientationOffsetY: 0
-      level: 0
-      cycleOffset: 0
-      loop: 0
-      hasAdditiveReferencePose: 0
-      loopTime: 0
-      loopBlend: 0
-      loopBlendOrientation: 0
-      loopBlendPositionY: 0
-      loopBlendPositionXZ: 0
-      keepOriginalOrientation: 0
-      keepOriginalPositionY: 1
-      keepOriginalPositionXZ: 0
-      heightFromFeet: 0
-      mirror: 0
-      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
-      curves: []
-      events: []
-      transformMask: []
-      maskType: 3
-      maskSource: {instanceID: 0}
-      additiveReferencePoseFrame: 0
+    clipAnimations: []
     isReadable: 0
   meshes:
     lODScreenPercentages: []

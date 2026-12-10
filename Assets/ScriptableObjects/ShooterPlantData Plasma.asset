@@ -16,7 +16,7 @@ MonoBehaviour:
   attackSound: Peashooter_Shoot
   deathSound: Peashooter_Die
   maxHealth: 120
-  damage: 25
+  damage: 70
   range: 25
   attackParticles: {fileID: 2684996914122972571, guid: 313ec37039589cf41bdab09841436457, type: 3}
   bulletPrefab: {fileID: 2684996914122972571, guid: e5153164c3d097c45ad518c2fb8b46e4, type: 3}

@@ -112,7 +112,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d1d20eeef2c827f43b647395d2ca21a1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DanceZombie
-  characterAnimator: {fileID: 0}
+  characterAnimator: {fileID: 2792197795650060129}
   initialRotationY: 270
   blinkDuration: 3
   zombieData: {fileID: 11400000, guid: 1d58559e39645714da21de7144752b97, type: 2}
